@@ -16,10 +16,3 @@
 
 
 
-
-
-
-
-
-Keyword: Es besteht immer aus vier Buchstaben, und zwar mit ‚#‘ oder ‚$‘ anfängt.  Z. B. #ABS   $FQI
-
